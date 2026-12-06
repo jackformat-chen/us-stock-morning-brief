@@ -5,7 +5,7 @@
     <link>https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/index.html</link>
     <language>zh-tw</language>
     <description>每日早晨 06:30 前自動產出的隔夜美股大市、總經大事與個人自選股 6–10 分鐘深度 Podcast。</description>
-    <lastBuildDate>Sun, 06 Dec 2026 23:36:54 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:36:04 +0800</lastBuildDate>
     <itunes:author>AI 美股早報主播</itunes:author>
     <itunes:summary>每日早晨自動整理隔夜美股大盤、總經事件與個人自選股深度分析。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -14,6 +14,15 @@
     </itunes:category>
     <itunes:image href="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/cover.png" />
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12/07（星期一）本週美股財經大事與財報前瞻</title>
+      <description>30 秒晨間總結：上週五美股主要指數遭到修正、費半大跌超過 6%，主要受 AI 概念股雜音與就業市場數據降溫影響；本週市場將迎來 23 小時全天候交易新紀元，投資人需密切留意聯準會動向與經濟數據對利率決策的最新衝擊。</description>
+      <guid isPermaLink="false">us-stock-brief-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:36:04 +0800</pubDate>
+      <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2026-12-07.mp3" length="9660716" type="audio/mpeg" />
+      <itunes:duration>10:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/06（星期日）本週美股總結與持股週報</title>
       <description>30 秒晨間總結：本週美股受到 11 月意外爆冷的新、AI 成長疑慮與聯準會降息決策前夕的觀望交織影響，盤勢震盪劇烈；費半指數單日大跌重挫但週線仍保有微幅漲幅，整體市場情緒轉趨謹慎，請留意高本益比與科技股的資金挪移風險。</description>
