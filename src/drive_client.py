@@ -2,13 +2,16 @@
 
 from __future__ import annotations
 
+import base64
 import io
 import json
 import logging
+import os
 import re
 from pathlib import Path
 from typing import Any
 
+import requests
 from google.oauth2 import service_account
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload, MediaIoBaseDownload
@@ -154,8 +157,48 @@ class GoogleDriveClient:
         logger.info("已上傳至 Google Drive：%s", local_path.name)
         return created["id"]
 
+    def _upload_via_apps_script(
+        self,
+        upload_url: str,
+        secret: str,
+        year_month: str,
+        local_path: Path,
+        mime_type: str,
+    ) -> str:
+        """透過使用者本人的 Google Apps Script 網頁應用程式上傳檔案（使用個人 5TB 空間配額）。"""
+        b64_content = base64.b64encode(local_path.read_bytes()).decode("ascii")
+        payload = {
+            "secret": secret,
+            "year_month": year_month,
+            "filename": local_path.name,
+            "mime_type": mime_type,
+            "content_base64": b64_content,
+        }
+        resp = requests.post(upload_url, json=payload, timeout=180, allow_redirects=True)
+        resp.raise_for_status()
+        try:
+            data = resp.json()
+        except Exception as exc:
+            snippet = resp.text[:300].replace("\n", " ")
+            raise RuntimeError(f"Google Apps Script 回應非 JSON 格式（請確認部署權限為『所有人』）：{snippet}") from exc
+
+        if not data.get("ok"):
+            raise RuntimeError(f"Google Apps Script 上傳失敗：{data.get('error')}")
+        file_id = str(data.get("fileId", ""))
+        logger.info("已透過個人 Google Drive 通道上傳：%s (ID: %s)", local_path.name, file_id)
+        return file_id
+
     def upload_daily_bundle(self, year_month: str, pdf_path: Path, md_path: Path, mp3_path: Path) -> None:
         """將當日 PDF、Markdown 與 MP3 上傳到 YYYY-MM 月份子資料夾。"""
+        upload_url = os.getenv("GOOGLE_DRIVE_UPLOAD_URL", "").strip()
+        if upload_url:
+            secret = os.getenv("PODCAST_SECRET_PATH", "private-brief").strip().strip("/")
+            logger.info("使用個人 Google Apps Script 通道上傳檔案至 Google Drive（%s）...", year_month)
+            self._upload_via_apps_script(upload_url, secret, year_month, pdf_path, "application/pdf")
+            self._upload_via_apps_script(upload_url, secret, year_month, md_path, "text/markdown")
+            self._upload_via_apps_script(upload_url, secret, year_month, mp3_path, "audio/mpeg")
+            return
+
         month_folder_id = self._get_or_create_subfolder(self.root_folder_id, year_month)
         self.upload_or_update_file(month_folder_id, pdf_path, "application/pdf")
         self.upload_or_update_file(month_folder_id, md_path, "text/markdown")
