@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex,nofollow" />
+<title>我的美股晨間深度早報（語音播放器）</title>
+<style>
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    background: #F8FAFC;
+    color: #0F172A;
+    margin: 0;
+    padding: 20px 16px 48px;
+    font-size: 20px;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header {
+    background: #0F172A;
+    color: #FFFFFF;
+    padding: 24px;
+    border-radius: 16px;
+    margin-bottom: 22px;
+  }
+  header h1 { margin: 0 0 8px; font-size: 28px; line-height: 1.3; }
+  header p { margin: 0; font-size: 18px; color: #CBD5E1; }
+  .speed-bar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    align-items: center;
+  }
+  .speed-btn {
+    font-size: 18px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: 2px solid #1E3A5F;
+    background: #FFFFFF;
+    color: #1E3A5F;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .speed-btn.active {
+    background: #1E3A5F;
+    color: #FFFFFF;
+  }
+  .card {
+    background: #FFFFFF;
+    border: 2px solid #E2E8F0;
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+  }
+  .meta { font-size: 17px; color: #475569; margin-bottom: 8px; }
+  .tag {
+    display: inline-block;
+    background: #B91C1C;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 999px;
+    margin-right: 8px;
+  }
+  .card h2 { margin: 0 0 10px; font-size: 23px; line-height: 1.4; }
+  .summary { margin: 0 0 16px; font-size: 18px; color: #334155; }
+  audio { width: 100%; height: 52px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>美股晨間深度早報</h1>
+    <p>大字體語音播放頁 · 支援 iPhone 擴音與 AirPlay 投放至 HomePod mini</p>
+  </header>
+  <div class="speed-bar">
+    <strong>播放倍速：</strong>
+    <button class="speed-btn" onclick="setSpeed(0.9, this)">0.9x 慢速</button>
+    <button class="speed-btn active" onclick="setSpeed(1.0, this)">1.0x 正常</button>
+    <button class="speed-btn" onclick="setSpeed(1.25, this)">1.25x 稍快</button>
+    <button class="speed-btn" onclick="setSpeed(1.5, this)">1.5x 快速</button>
+  </div>
+  <article class="card">
+  <div class="meta"><span class='tag'>最新一集</span> <span>2026-12-06</span> · <span>片長 09:56</span></div>
+  <h2>12/06（星期日）本週美股總結與持股週報</h2>
+  <p class="summary">30 秒晨間總結：本週美股受到 11 月意外爆冷的新、AI 成長疑慮與聯準會降息決策前夕的觀望交織影響，盤勢震盪劇烈；費半指數單日大跌重挫但週線仍保有微幅漲幅，整體市場情緒轉趨謹慎，請留意高本益比與科技股的資金挪移風險。</p>
+  <audio controls preload="none" src="episodes/2026-12-06.mp3"></audio>
+</article>
+</div>
+<script>
+function setSpeed(rate, btn) {
+  document.querySelectorAll('audio').forEach(a => a.playbackRate = rate);
+  document.querySelectorAll('.speed-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+}
+</script>
+</body>
+</html>
