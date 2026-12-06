@@ -1,0 +1,9 @@
+# 我的美股自選股／持股清單
+# 使用方式：每行輸入一個美股代碼（不區分大小寫），# 開頭為註解不會被讀取
+# 你也可以在 Google Drive 裡建立名為「watchlist」的 Google 文件或試算表，用手機隨時增刪！
+
+NVDA
+AAPL
+MSFT
+TSM
+VOO
