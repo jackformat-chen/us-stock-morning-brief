@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import logging
 import re
+import time
 from datetime import datetime
 from typing import Any
 
@@ -14,6 +15,41 @@ from google.genai import types
 from .config import AppConfig, mode_display_title
 
 logger = logging.getLogger(__name__)
+
+FALLBACK_TEXT_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"]
+
+
+def _generate_with_retry(
+    client: genai.Client,
+    primary_model: str,
+    contents: str,
+    config: types.GenerateContentConfig,
+) -> Any:
+    """遇到 Gemini 503/429 瞬間塞車時自動退避重試，必要時切換備用模型。"""
+    models_to_try = [primary_model] + [m for m in FALLBACK_TEXT_MODELS if m != primary_model]
+    last_exc: Exception | None = None
+
+    for model_name in models_to_try:
+        for attempt, delay in enumerate((0, 8, 20), start=1):
+            if delay:
+                logger.info("等待 %d 秒後重試模型 %s（第 %d 次）...", delay, model_name, attempt)
+                time.sleep(delay)
+            try:
+                return client.models.generate_content(
+                    model=model_name,
+                    contents=contents,
+                    config=config,
+                )
+            except Exception as exc:
+                last_exc = exc
+                err_str = str(exc)
+                if "503" in err_str or "429" in err_str or "UNAVAILABLE" in err_str or "RESOURCE_EXHAUSTED" in err_str:
+                    logger.warning("模型 %s 暫時忙碌（第 %d 次）：%s", model_name, attempt, exc)
+                    continue
+                logger.warning("模型 %s 發生非暫時性錯誤，改試下一個備用模型：%s", model_name, exc)
+                break
+
+    raise RuntimeError(f"所有 Gemini 文字模型均暫時無法回應：{last_exc}") from last_exc
 
 
 def _build_context_payload(
@@ -145,8 +181,9 @@ def generate_markdown_report(
 """
 
     logger.info("正在呼叫 Gemini (%s) 生成繁體中文書面報告...", cfg.gemini_model)
-    response = client.models.generate_content(
-        model=cfg.gemini_model,
+    response = _generate_with_retry(
+        client=client,
+        primary_model=cfg.gemini_model,
         contents=user_prompt,
         config=types.GenerateContentConfig(
             system_instruction=system_instruction,
@@ -232,8 +269,9 @@ def generate_podcast_script(
 """
 
     logger.info("正在呼叫 Gemini (%s) 生成 %s 模式深度 Podcast 講稿...", cfg.gemini_model, cfg.podcast_style)
-    response = client.models.generate_content(
-        model=cfg.gemini_model,
+    response = _generate_with_retry(
+        client=client,
+        primary_model=cfg.gemini_model,
         contents=user_prompt,
         config=types.GenerateContentConfig(
             system_instruction=system_instruction,
