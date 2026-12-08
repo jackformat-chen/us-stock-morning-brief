@@ -13,18 +13,14 @@ logger = logging.getLogger(__name__)
 MAJOR_INDICES: list[tuple[str, str]] = [
     ("^GSPC", "標普 500 指數 (S&P 500)"),
     ("^IXIC", "那斯達克綜合指數 (Nasdaq)"),
-    ("^DJI", "道瓊工業指數 (Dow Jones)"),
     ("^SOX", "費城半導體指數 (PHLX Semiconductor)"),
     ("^RUT", "羅素 2000 小型股指數 (Russell 2000)"),
 ]
 
 MACRO_INDICATORS: list[tuple[str, str, str]] = [
-    ("^TNX", "美國 10 年期公債殖利率", "%"),
     ("^VIX", "VIX 恐慌指數", ""),
     ("DX-Y.NYB", "美元指數 (DXY)", ""),
     ("CL=F", "WTI 原油期貨", "USD"),
-    ("GC=F", "黃金期貨", "USD"),
-    ("BTC-USD", "比特幣 (BTC)", "USD"),
 ]
 
 

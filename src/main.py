@@ -1,4 +1,4 @@
-"""主程式入口：串聯讀取自選股 -> 抓行情與新聞 -> Gemini 撰稿 -> 產出 PDF/MD/MP3 -> 上傳 Google Drive 與 Podcast RSS。"""
+"""主程式入口：串聯讀取自選股 -> 抓行情/CNN/溫斯坦/新聞 -> Gemini 撰稿 -> 產出 PDF/MD/MP3 -> 上傳 Google Drive 與 Podcast RSS。"""
 
 from __future__ import annotations
 
@@ -10,11 +10,13 @@ import sys
 from .ai_generator import generate_markdown_report, generate_podcast_script
 from .config import AppConfig, determine_brief_mode, mode_display_title, now_taipei
 from .drive_client import GoogleDriveClient, load_local_watchlist
+from .fear_greed import fetch_cnn_fear_and_greed
 from .market_data import fetch_market_snapshot
 from .news_fetcher import fetch_all_news
 from .pdf_exporter import export_markdown_to_pdf
 from .podcast_publisher import publish_podcast_site
 from .tts_generator import generate_podcast_mp3
+from .weinstein_analyzer import analyze_weinstein_stages
 
 logging.basicConfig(
     level=logging.INFO,
@@ -33,7 +35,7 @@ def _extract_short_summary(md_text: str) -> str:
             text = re.sub(r"[*_`]", "", text).strip()
             if text:
                 return text
-    return "每日早晨自動整理的隔夜美股大市、總經大事與個人自選股深度分析。"
+    return "每日早晨自動整理的隔夜美股大市、溫斯坦四階段位階、CNN 市場情緒與個人自選股深度分析。"
 
 
 def run_pipeline(local_only: bool = False) -> int:
@@ -61,12 +63,27 @@ def run_pipeline(local_only: bool = False) -> int:
         logger.info("未啟用 Google Drive（本機測試模式或尚未設定金鑰），使用本機 watchlist.txt。")
         watchlist = load_local_watchlist(cfg.local_watchlist_path)
 
-    # 2. 抓取美股大盤與自選股行情 + 隔夜財經新聞
+    # 2. 抓取美股大盤與自選股行情 + CNN 恐懼與貪婪指數 + 溫斯坦三大指數四階段 + 隔夜新聞
     market_data = fetch_market_snapshot(watchlist)
+    fear_greed_data = fetch_cnn_fear_and_greed()
+    try:
+        weinstein_data = analyze_weinstein_stages()
+    except Exception as exc:
+        logger.warning("溫斯坦四階段分析過程發生異常（不中斷早報產出）: %s", exc)
+        weinstein_data = {"confirmed_week_ending": None, "indices": [], "error": str(exc)}
+
     news_data = fetch_all_news(watchlist, brief_mode=brief_mode)
 
     # 3. 呼叫 Gemini 產出書面 Markdown 與 6–10 分鐘深度 Podcast 講稿
-    md_text = generate_markdown_report(cfg, dt_taipei, brief_mode, market_data, news_data)
+    md_text = generate_markdown_report(
+        cfg=cfg,
+        dt_taipei=dt_taipei,
+        brief_mode=brief_mode,
+        market_data=market_data,
+        news_data=news_data,
+        fear_greed_data=fear_greed_data,
+        weinstein_data=weinstein_data,
+    )
     podcast_segments = generate_podcast_script(cfg, dt_taipei, brief_mode, md_text)
 
     # 4. 輸出本機檔案（MD、大字體 PDF、MP3）
