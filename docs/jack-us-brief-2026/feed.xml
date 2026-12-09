@@ -5,7 +5,7 @@
     <link>https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/index.html</link>
     <language>zh-tw</language>
     <description>每日早晨 06:30 前自動產出的隔夜美股大市、總經大事與個人自選股 6–10 分鐘深度 Podcast。</description>
-    <lastBuildDate>Wed, 09 Dec 2026 06:46:44 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:57:42 +0800</lastBuildDate>
     <itunes:author>AI 美股早報主播</itunes:author>
     <itunes:summary>每日早晨自動整理隔夜美股大盤、總經事件與個人自選股深度分析。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -14,6 +14,15 @@
     </itunes:category>
     <itunes:image href="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/cover.png" />
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12/10（星期四）隔夜美股深度早報</title>
+      <description>30 秒晨間總結：聯準會如預期升息 2 碼（實際為 25 個基點）並暗示未來可能進一步升息，引發市場震盪後尾盤拉回，三大指數全數處於溫斯坦第四階段下降趨勢。面對信用條件惡化與通膨隱憂，投資人務必堅守紀律，嚴格禁止抄底與向下攤平。</description>
+      <guid isPermaLink="false">us-stock-brief-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 06:57:42 +0800</pubDate>
+      <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2026-12-10.mp3" length="10026668" type="audio/mpeg" />
+      <itunes:duration>10:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/09（星期三）隔夜美股深度早報</title>
       <description>30 秒晨間總結：隔夜美股在科技股帶動下迎來技術性反彈，但整體市場正高度聚焦聯準會即將到來的利率決議與通膨隱憂。溫斯坦架構顯示三大核心指數仍穩居第四階段（下降階段），逢彈應嚴格遵守防守紀律，切勿盲目抄底或向下攤平。</description>
