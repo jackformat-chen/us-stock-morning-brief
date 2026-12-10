@@ -3,7 +3,7 @@ name: Daily US Stock Morning Brief
 on:
   schedule:
     # 每天 UTC 22:00 啟動 = 台灣時間每天早上 06:00（約 06:05 前完成，早於 06:30）
-    - cron: "0 22 * * *"
+    - cron: "17 21 * * *"
   workflow_dispatch:
     inputs:
       brief_mode:
