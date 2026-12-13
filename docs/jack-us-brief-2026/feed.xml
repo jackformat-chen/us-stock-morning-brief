@@ -5,7 +5,7 @@
     <link>https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/index.html</link>
     <language>zh-tw</language>
     <description>每日早晨 06:30 前自動產出的隔夜美股大市、總經大事與個人自選股 6–10 分鐘深度 Podcast。</description>
-    <lastBuildDate>Sun, 13 Dec 2026 06:26:16 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:22:58 +0800</lastBuildDate>
     <itunes:author>AI 美股早報主播</itunes:author>
     <itunes:summary>每日早晨自動整理隔夜美股大盤、總經事件與個人自選股深度分析。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -14,6 +14,15 @@
     </itunes:category>
     <itunes:image href="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/cover.png" />
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12/14（星期一）本週美股財經大事與財報前瞻</title>
+      <description>30 秒晨間總結：美股三大指數目前全面處於溫斯坦第四階段（下降階段），市場籠罩在 24 分的「極度恐懼」情緒中。本週聚焦聯準會動向、經濟成長壓力與記憶體大廠財報，溫斯坦紀律提醒：絕對不可因為跌深、便宜而抄底或向下攤平，務必保持現金、靜待止跌打底。</description>
+      <guid isPermaLink="false">us-stock-brief-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 06:22:58 +0800</pubDate>
+      <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2026-12-14.mp3" length="7936172" type="audio/mpeg" />
+      <itunes:duration>08:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/13（星期日）本週美股總結與持股週報</title>
       <description>30 秒晨間總結：聯準會本週如期升息 25 個基點並釋放偏鷹訊號，加上中東地緣政治與通膨擔憂，引發美股三大指數全面回檔、市場情緒落入 24 分的「極度恐懼」。依史丹·溫斯坦四階段分析，目前大盤皆已確立進入第四階段（下降階段），溫斯坦紀律嚴格提醒：絕對禁止買入、抄底與向下攤平，務必保持耐心靜待止跌打底。</description>
