@@ -5,7 +5,7 @@
     <link>https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/index.html</link>
     <language>zh-tw</language>
     <description>每日早晨 06:30 前自動產出的隔夜美股大市、總經大事與個人自選股 6–10 分鐘深度 Podcast。</description>
-    <lastBuildDate>Fri, 18 Dec 2026 05:48:46 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:45:23 +0800</lastBuildDate>
     <itunes:author>AI 美股早報主播</itunes:author>
     <itunes:summary>每日早晨自動整理隔夜美股大盤、總經事件與個人自選股深度分析。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -14,6 +14,15 @@
     </itunes:category>
     <itunes:image href="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/cover.png" />
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12/19（星期六）隔夜美股深度早報</title>
+      <description>30 秒晨間總結：隔夜美股在大型科技股與特斯拉強勢帶動下延續反彈氣勢，標普與那指皆迎來顯著單日漲幅；然而從史丹·溫斯坦四階段來看，三大指數目前均處於第四階段（下降階段），市場情緒仍受 AI 驅動的通膨壓力與高利率預期牽動。溫斯坦原著紀律提醒：絕對不可因跌深而盲目抄底或向下攤平，務必保持耐心，靜待止跌打底。</description>
+      <guid isPermaLink="false">us-stock-brief-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 05:45:23 +0800</pubDate>
+      <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2026-12-19.mp3" length="11069996" type="audio/mpeg" />
+      <itunes:duration>11:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/18（星期五）隔夜美股深度早報</title>
       <description>30 秒晨間總結：受輝達利多與 AI 晶片信心回歸激勵，美股迎來強勁反彈，那斯達克大漲逾 4%、費半狂飆 8.65%，標普 500 逼近全年最佳單日表現之一；惟從史丹·溫斯坦（Stan Weinstein）四階段分析來看，三大指數週線仍處於第四階段（下降階段），市場情緒亦處於 32 分的「恐懼」區間。紀律提醒：絕對不可因為跌深、便宜而抄底或向下攤平，務必保持理性，靜待打底完成。</description>
