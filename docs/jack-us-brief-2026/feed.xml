@@ -5,7 +5,7 @@
     <link>https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/index.html</link>
     <language>zh-tw</language>
     <description>每日早晨 06:30 前自動產出的隔夜美股大市、總經大事與個人自選股 6–10 分鐘深度 Podcast。</description>
-    <lastBuildDate>Sat, 19 Dec 2026 05:45:23 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:42:04 +0800</lastBuildDate>
     <itunes:author>AI 美股早報主播</itunes:author>
     <itunes:summary>每日早晨自動整理隔夜美股大盤、總經事件與個人自選股深度分析。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -14,6 +14,15 @@
     </itunes:category>
     <itunes:image href="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/cover.png" />
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12/20（星期日）本週美股總結與持股週報</title>
+      <description>30 秒晨間總結：本週美股三大指數經歷劇烈震盪後迎來反彈，那斯達克單週大漲 +5.51%、費半強彈 +11.20%，但從史丹·溫斯坦週線四階段來看，三大核心指數目前仍處於結構性的第四階段（下降階段）。市場情緒指數落在 40 分・恐懼，溫斯坦原著紀律提醒：下跌趨勢中的反彈切勿輕易定調為牛市重返，嚴格禁止抄底與向下攤平，耐心等待打底完成。</description>
+      <guid isPermaLink="false">us-stock-brief-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 05:42:04 +0800</pubDate>
+      <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2026-12-20.mp3" length="8455340" type="audio/mpeg" />
+      <itunes:duration>08:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/19（星期六）隔夜美股深度早報</title>
       <description>30 秒晨間總結：隔夜美股在大型科技股與特斯拉強勢帶動下延續反彈氣勢，標普與那指皆迎來顯著單日漲幅；然而從史丹·溫斯坦四階段來看，三大指數目前均處於第四階段（下降階段），市場情緒仍受 AI 驅動的通膨壓力與高利率預期牽動。溫斯坦原著紀律提醒：絕對不可因跌深而盲目抄底或向下攤平，務必保持耐心，靜待止跌打底。</description>
@@ -129,15 +138,6 @@
       <pubDate>Mon, 07 Dec 2026 06:36:04 +0800</pubDate>
       <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2026-12-07.mp3" length="9660716" type="audio/mpeg" />
       <itunes:duration>10:04</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12/06（星期日）本週美股總結與持股週報</title>
-      <description>30 秒晨間總結：本週美股受到 11 月意外爆冷的新、AI 成長疑慮與聯準會降息決策前夕的觀望交織影響，盤勢震盪劇烈；費半指數單日大跌重挫但週線仍保有微幅漲幅，整體市場情緒轉趨謹慎，請留意高本益比與科技股的資金挪移風險。</description>
-      <guid isPermaLink="false">us-stock-brief-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 23:36:54 +0800</pubDate>
-      <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2026-12-06.mp3" length="9536684" type="audio/mpeg" />
-      <itunes:duration>09:56</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
