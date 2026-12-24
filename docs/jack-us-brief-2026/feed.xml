@@ -5,7 +5,7 @@
     <link>https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/index.html</link>
     <language>zh-tw</language>
     <description>每日早晨 06:30 前自動產出的隔夜美股大市、總經大事與個人自選股 6–10 分鐘深度 Podcast。</description>
-    <lastBuildDate>Thu, 24 Dec 2026 05:49:59 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:49:25 +0800</lastBuildDate>
     <itunes:author>AI 美股早報主播</itunes:author>
     <itunes:summary>每日早晨自動整理隔夜美股大盤、總經事件與個人自選股深度分析。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -14,6 +14,15 @@
     </itunes:category>
     <itunes:image href="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/cover.png" />
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>12/25（星期五）隔夜美股深度早報</title>
+      <description>30 秒晨間總結：美股在平安夜假期縮短交易中受貿易樂觀情緒與大型股帶動收高，標普與那斯達克迎來連續第二週上漲，市場情緒維持中性。溫斯坦紀律提醒：目前大盤核心指數仍處於第四階段（下降階段），絕對不可因為跌深或便宜而盲目抄底或向下攤平，務必保持耐心等待止跌打底。</description>
+      <guid isPermaLink="false">us-stock-brief-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 05:49:25 +0800</pubDate>
+      <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2026-12-25.mp3" length="8669228" type="audio/mpeg" />
+      <itunes:duration>09:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12/24（星期四）隔夜美股深度早報</title>
       <description>30 秒晨間總結：美國核心通膨數據加速升溫並創三年新高，令市場交投轉趨謹慎，但在輝達（Nvidia）等科技股帶動下，美股主要指數多數收高，聖誕假期前夕延續「聖誕老人行情」希望；溫斯坦四階段量化分析顯示目前大盤仍處於第四階段（下降階段），法人與投資人務必嚴守紀律，嚴格禁止買入、抄底與向下攤平。</description>
@@ -129,15 +138,6 @@
       <pubDate>Sat, 12 Dec 2026 06:18:44 +0800</pubDate>
       <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2026-12-12.mp3" length="11047340" type="audio/mpeg" />
       <itunes:duration>11:30</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12/11（星期五）隔夜美股深度早報</title>
-      <description>30 秒晨間總結：聯準會意外升息與通膨黏性引發市場恐慌，美股四大指數全面重挫約 3% 至 4.6%，費半更因 AI 融資與晶片供應疑慮崩跌超過 4.6%；CNN 情緒指標直墜至 24 分的「極度恐懼」。溫斯坦紀律提醒：三大指數已確立處於第四階段（下降階段），絕對不可因為跌深、便宜而抄底或向下攤平，務必嚴守現金為王、靜待打底紀律。</description>
-      <guid isPermaLink="false">us-stock-brief-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 06:27:53 +0800</pubDate>
-      <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2026-12-11.mp3" length="8885420" type="audio/mpeg" />
-      <itunes:duration>09:15</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
