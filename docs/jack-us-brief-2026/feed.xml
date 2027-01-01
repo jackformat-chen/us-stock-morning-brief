@@ -5,7 +5,7 @@
     <link>https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/index.html</link>
     <language>zh-tw</language>
     <description>每日早晨 06:30 前自動產出的隔夜美股大市、總經大事與個人自選股 6–10 分鐘深度 Podcast。</description>
-    <lastBuildDate>Fri, 01 Jan 2027 05:47:11 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:46:01 +0800</lastBuildDate>
     <itunes:author>AI 美股早報主播</itunes:author>
     <itunes:summary>每日早晨自動整理隔夜美股大盤、總經事件與個人自選股深度分析。</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
@@ -14,6 +14,15 @@
     </itunes:category>
     <itunes:image href="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/cover.png" />
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>01/02（星期六）隔夜美股深度早報</title>
+      <description>30 秒晨間總結：美股在 2026 年底遭遇連續賣壓收黑，華爾街迎來 2022 年以來最差的一年，三大指數全面落入溫斯坦第四階段（下降階段）。面對新年開局與市場情緒的「恐懼」氛圍，投資人務必嚴守紀律，切勿因跌深或便宜而盲目抄底。</description>
+      <guid isPermaLink="false">us-stock-brief-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 05:46:01 +0800</pubDate>
+      <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2027-01-02.mp3" length="8389676" type="audio/mpeg" />
+      <itunes:duration>08:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>01/01（星期五）隔夜美股深度早報</title>
       <description>30 秒晨間總結：美股 2026 年封關日受中東地緣政治緊張與聯準會升息隱憂夾擊全面收黑，三大指數與大盤基準均處於溫斯坦第四階段下降趨勢。面對動盪開局，投資人務必嚴守紀律，切勿盲目抄底或向下攤平。</description>
@@ -129,15 +138,6 @@
       <pubDate>Sun, 20 Dec 2026 05:42:04 +0800</pubDate>
       <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2026-12-20.mp3" length="8455340" type="audio/mpeg" />
       <itunes:duration>08:48</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>12/19（星期六）隔夜美股深度早報</title>
-      <description>30 秒晨間總結：隔夜美股在大型科技股與特斯拉強勢帶動下延續反彈氣勢，標普與那指皆迎來顯著單日漲幅；然而從史丹·溫斯坦四階段來看，三大指數目前均處於第四階段（下降階段），市場情緒仍受 AI 驅動的通膨壓力與高利率預期牽動。溫斯坦原著紀律提醒：絕對不可因跌深而盲目抄底或向下攤平，務必保持耐心，靜待止跌打底。</description>
-      <guid isPermaLink="false">us-stock-brief-2026-12-19</guid>
-      <pubDate>Sat, 19 Dec 2026 05:45:23 +0800</pubDate>
-      <enclosure url="https://jackformat-chen.github.io/us-stock-morning-brief/jack-us-brief-2026/episodes/2026-12-19.mp3" length="11069996" type="audio/mpeg" />
-      <itunes:duration>11:32</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
